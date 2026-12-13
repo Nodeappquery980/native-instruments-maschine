@@ -119,3 +119,4 @@ Raise the buffer size in Preferences > Audio, confirm the ASIO driver for your i
 Maschine is a product of Native Instruments GmbH. Windows, ASIO, and VST are referenced for compatibility context only. Feature sets and menu labels can differ between Maschine versions, so check the documentation bundled with your installed release.
 
 <!-- m:be8dc06619 -->
+
